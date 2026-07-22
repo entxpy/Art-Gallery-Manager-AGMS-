@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=ArtGalleryGUI
+comment1.params=
+comment1.target=ArtGalleryGUI()
+comment2.params=e
+comment2.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment3.params=id
+comment3.target=ArtGalleryVisitor\ findVisitorById(int)
+comment4.params=
+comment4.target=void\ clearAllFields()
+comment5.params=
+comment5.target=void\ saveVisitorDataToFile()
+comment6.params=
+comment6.target=void\ readVisitorDataFromFile()
+comment7.params=message
+comment7.target=void\ showMessage(java.lang.String)
+comment8.params=args
+comment8.target=void\ main(java.lang.String[])
+numComments=9
